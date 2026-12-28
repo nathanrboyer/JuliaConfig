@@ -36,7 +36,6 @@ if isinteractive()
         ["eye"]                             => :(@usingany Eyeball),
         ["Faker"]                           => :(@usingany Faker),
         ["load", "save"]                    => :(@usingany FileIO, JLD2),
-        ["browse"]                          => :(@usingany FloatingTableView),
         ["format"]                          => :(@usingany Format),
         ["Figure", "lines", "scatter"]      => :(isdefined(Main, :Figure) || @usingany GLMakie),
         ["latexify", "@L_str"]              => :(@usingany Latexify, LaTeXStrings),
@@ -55,6 +54,7 @@ if isinteractive()
         ["@variables", "@parameters"]       => :(@usingany Symbolics, Nemo),
         ["@test", "@testset"]               => :(@usingany Test),
         ["TestEnv"]                         => :(@usingany TestEnv),
+        ["variable_explorer"]               => :(@usingany VariableExplorer),
         ["XLSX"]                            => :(@usingany XLSX),
     ])
 end
